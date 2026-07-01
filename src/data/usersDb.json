@@ -1,0 +1,30 @@
+[
+  {
+    "id": "1",
+    "name": "라임 관리자",
+    "email": "admin@limefriends.com",
+    "password": "$2b$10$TgPNNgyGYJon/txvQm9SXemU9zD2DfJxUGIpzIGZQiVcqCdZloaym",
+    "role": "admin"
+  },
+  {
+    "id": "2",
+    "name": "라임 컨설턴트",
+    "email": "consultant@limefriends.com",
+    "password": "$2b$10$TgPNNgyGYJon/txvQm9SXemU9zD2DfJxUGIpzIGZQiVcqCdZloaym",
+    "role": "consultant"
+  },
+  {
+    "id": "3",
+    "name": "라임 교육생",
+    "email": "student@limefriends.com",
+    "password": "$2b$10$TgPNNgyGYJon/txvQm9SXemU9zD2DfJxUGIpzIGZQiVcqCdZloaym",
+    "role": "student"
+  },
+  {
+    "id": "1782877265207",
+    "name": "물안경",
+    "email": "zayoen@naver.com",
+    "password": "$2b$10$I.4hlaLgqP757R2BIJMs7eU2tRG/5GwkOzlaVrnogdLKbA22AHK02",
+    "role": "consultant"
+  }
+]
